@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-01T11:00:26Z",
-  "curve_date": "2026-11-30",
+  "generated_at": "2026-12-04T11:07:21Z",
+  "curve_date": "2026-12-03",
   "curve": [
     {
       "tenor": "1 Mo",
       "years": 0.08333333333333333,
-      "rate": 4.28
+      "rate": 4.29
     },
     {
       "tenor": "1.5 Month",
       "years": 0.125,
-      "rate": 4.29
+      "rate": 4.3
     },
     {
       "tenor": "2 Mo",
       "years": 0.16666666666666666,
-      "rate": 4.31
+      "rate": 4.35
     },
     {
       "tenor": "3 Mo",
       "years": 0.25,
-      "rate": 4.32
+      "rate": 4.34
     },
     {
       "tenor": "4 Mo",
       "years": 0.3333333333333333,
-      "rate": 4.4
+      "rate": 4.45
     },
     {
       "tenor": "6 Mo",
       "years": 0.5,
-      "rate": 4.5
+      "rate": 4.52
     },
     {
       "tenor": "1 Yr",
       "years": 1,
-      "rate": 4.64
+      "rate": 4.71
     },
     {
       "tenor": "2 Yr",
       "years": 2,
-      "rate": 4.74
+      "rate": 4.86
     },
     {
       "tenor": "3 Yr",
       "years": 3,
-      "rate": 4.74
+      "rate": 4.89
     },
     {
       "tenor": "5 Yr",
       "years": 5,
-      "rate": 4.76
+      "rate": 4.92
     },
     {
       "tenor": "7 Yr",
       "years": 7,
-      "rate": 4.83
+      "rate": 4.99
     },
     {
       "tenor": "10 Yr",
       "years": 10,
-      "rate": 4.93
+      "rate": 5.08
     },
     {
       "tenor": "20 Yr",
       "years": 20,
-      "rate": 5.35
+      "rate": 5.47
     },
     {
       "tenor": "30 Yr",
       "years": 30,
-      "rate": 5.31
+      "rate": 5.42
     }
   ],
   "spreads": {
     "2yr10yr": {
       "label": "2Y-10Y",
-      "current": 0.19,
+      "current": 0.22,
       "inverted": false,
       "history": [
         {
@@ -1986,12 +1986,24 @@
         {
           "date": "2026-11-30",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
         }
       ]
     },
     "3mo10yr": {
       "label": "3M-10Y",
-      "current": 0.61,
+      "current": 0.74,
       "inverted": false,
       "history": [
         {
@@ -3901,6 +3913,18 @@
         {
           "date": "2026-11-30",
           "value": 0.61
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.74
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.74
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.74
         }
       ]
     }
