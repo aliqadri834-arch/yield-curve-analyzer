@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T11:53:33Z",
-  "curve_date": "2026-12-11",
+  "generated_at": "2026-12-15T16:05:51Z",
+  "curve_date": "2026-12-14",
   "curve": [
     {
       "tenor": "1 Mo",
@@ -10,27 +10,27 @@
     {
       "tenor": "1.5 Month",
       "years": 0.125,
-      "rate": 4.32
+      "rate": 4.34
     },
     {
       "tenor": "2 Mo",
       "years": 0.16666666666666666,
-      "rate": 4.38
+      "rate": 4.39
     },
     {
       "tenor": "3 Mo",
       "years": 0.25,
-      "rate": 4.37
+      "rate": 4.39
     },
     {
       "tenor": "4 Mo",
       "years": 0.3333333333333333,
-      "rate": 4.47
+      "rate": 4.5
     },
     {
       "tenor": "6 Mo",
       "years": 0.5,
-      "rate": 4.55
+      "rate": 4.58
     },
     {
       "tenor": "1 Yr",
@@ -40,37 +40,37 @@
     {
       "tenor": "2 Yr",
       "years": 2,
-      "rate": 4.74
+      "rate": 4.72
     },
     {
       "tenor": "3 Yr",
       "years": 3,
-      "rate": 4.72
+      "rate": 4.7
     },
     {
       "tenor": "5 Yr",
       "years": 5,
-      "rate": 4.73
+      "rate": 4.7
     },
     {
       "tenor": "7 Yr",
       "years": 7,
-      "rate": 4.8
+      "rate": 4.76
     },
     {
       "tenor": "10 Yr",
       "years": 10,
-      "rate": 4.88
+      "rate": 4.86
     },
     {
       "tenor": "20 Yr",
       "years": 20,
-      "rate": 5.3
+      "rate": 5.28
     },
     {
       "tenor": "30 Yr",
       "years": 30,
-      "rate": 5.26
+      "rate": 5.24
     }
   ],
   "spreads": {
@@ -2022,12 +2022,16 @@
         {
           "date": "2026-12-11",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.14
         }
       ]
     },
     "3mo10yr": {
       "label": "3M-10Y",
-      "current": 0.51,
+      "current": 0.47,
       "inverted": false,
       "history": [
         {
@@ -3973,6 +3977,10 @@
         {
           "date": "2026-12-11",
           "value": 0.51
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.47
         }
       ]
     }
