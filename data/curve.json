@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T02:35:42Z",
-  "curve_date": "2026-12-16",
+  "generated_at": "2026-12-18T01:34:51Z",
+  "curve_date": "2026-12-17",
   "curve": [
     {
       "tenor": "1 Mo",
       "years": 0.08333333333333333,
-      "rate": 4.3
+      "rate": 4.31
     },
     {
       "tenor": "1.5 Month",
@@ -15,68 +15,68 @@
     {
       "tenor": "2 Mo",
       "years": 0.16666666666666666,
-      "rate": 4.4
+      "rate": 4.44
     },
     {
       "tenor": "3 Mo",
       "years": 0.25,
-      "rate": 4.39
+      "rate": 4.4
     },
     {
       "tenor": "4 Mo",
       "years": 0.3333333333333333,
-      "rate": 4.5
+      "rate": 4.52
     },
     {
       "tenor": "6 Mo",
       "years": 0.5,
-      "rate": 4.58
+      "rate": 4.6
     },
     {
       "tenor": "1 Yr",
       "years": 1,
-      "rate": 4.69
+      "rate": 4.73
     },
     {
       "tenor": "2 Yr",
       "years": 2,
-      "rate": 4.71
+      "rate": 4.81
     },
     {
       "tenor": "3 Yr",
       "years": 3,
-      "rate": 4.7
+      "rate": 4.81
     },
     {
       "tenor": "5 Yr",
       "years": 5,
-      "rate": 4.73
+      "rate": 4.82
     },
     {
       "tenor": "7 Yr",
       "years": 7,
-      "rate": 4.8
+      "rate": 4.89
     },
     {
       "tenor": "10 Yr",
       "years": 10,
-      "rate": 4.9
+      "rate": 4.99
     },
     {
       "tenor": "20 Yr",
       "years": 20,
-      "rate": 5.33
+      "rate": 5.41
     },
     {
       "tenor": "30 Yr",
       "years": 30,
-      "rate": 5.3
+      "rate": 5.38
     }
   ],
   "spreads": {
     "2yr10yr": {
       "label": "2Y-10Y",
-      "current": 0.19,
+      "current": 0.18,
       "inverted": false,
       "history": [
         {
@@ -2034,12 +2034,16 @@
         {
           "date": "2026-12-16",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.18
         }
       ]
     },
     "3mo10yr": {
       "label": "3M-10Y",
-      "current": 0.51,
+      "current": 0.59,
       "inverted": false,
       "history": [
         {
@@ -3997,6 +4001,10 @@
         {
           "date": "2026-12-16",
           "value": 0.51
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.59
         }
       ]
     }
