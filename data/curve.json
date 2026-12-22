@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T01:26:45Z",
-  "curve_date": "2026-12-18",
+  "generated_at": "2026-12-22T03:23:29Z",
+  "curve_date": "2026-12-21",
   "curve": [
     {
       "tenor": "1 Mo",
@@ -10,73 +10,73 @@
     {
       "tenor": "1.5 Month",
       "years": 0.125,
-      "rate": 4.35
+      "rate": 4.38
     },
     {
       "tenor": "2 Mo",
       "years": 0.16666666666666666,
-      "rate": 4.44
+      "rate": 4.45
     },
     {
       "tenor": "3 Mo",
       "years": 0.25,
-      "rate": 4.42
+      "rate": 4.45
     },
     {
       "tenor": "4 Mo",
       "years": 0.3333333333333333,
-      "rate": 4.52
+      "rate": 4.54
     },
     {
       "tenor": "6 Mo",
       "years": 0.5,
-      "rate": 4.61
+      "rate": 4.65
     },
     {
       "tenor": "1 Yr",
       "years": 1,
-      "rate": 4.74
+      "rate": 4.76
     },
     {
       "tenor": "2 Yr",
       "years": 2,
-      "rate": 4.81
+      "rate": 4.86
     },
     {
       "tenor": "3 Yr",
       "years": 3,
-      "rate": 4.82
+      "rate": 4.86
     },
     {
       "tenor": "5 Yr",
       "years": 5,
-      "rate": 4.82
+      "rate": 4.86
     },
     {
       "tenor": "7 Yr",
       "years": 7,
-      "rate": 4.88
+      "rate": 4.93
     },
     {
       "tenor": "10 Yr",
       "years": 10,
-      "rate": 4.98
+      "rate": 5.02
     },
     {
       "tenor": "20 Yr",
       "years": 20,
-      "rate": 5.41
+      "rate": 5.44
     },
     {
       "tenor": "30 Yr",
       "years": 30,
-      "rate": 5.37
+      "rate": 5.41
     }
   ],
   "spreads": {
     "2yr10yr": {
       "label": "2Y-10Y",
-      "current": 0.17,
+      "current": 0.16,
       "inverted": false,
       "history": [
         {
@@ -2042,12 +2042,16 @@
         {
           "date": "2026-12-18",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.16
         }
       ]
     },
     "3mo10yr": {
       "label": "3M-10Y",
-      "current": 0.56,
+      "current": 0.57,
       "inverted": false,
       "history": [
         {
@@ -4013,6 +4017,10 @@
         {
           "date": "2026-12-18",
           "value": 0.56
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.57
         }
       ]
     }
