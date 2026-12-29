@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-26T02:27:19Z",
-  "curve_date": "2026-12-24",
+  "generated_at": "2026-12-29T04:16:45Z",
+  "curve_date": "2026-12-28",
   "curve": [
     {
       "tenor": "1 Mo",
       "years": 0.08333333333333333,
-      "rate": 4.35
+      "rate": 4.36
     },
     {
       "tenor": "1.5 Month",
       "years": 0.125,
-      "rate": 4.44
+      "rate": 4.45
     },
     {
       "tenor": "2 Mo",
       "years": 0.16666666666666666,
-      "rate": 4.48
+      "rate": 4.49
     },
     {
       "tenor": "3 Mo",
       "years": 0.25,
-      "rate": 4.46
+      "rate": 4.5
     },
     {
       "tenor": "4 Mo",
@@ -30,12 +30,12 @@
     {
       "tenor": "6 Mo",
       "years": 0.5,
-      "rate": 4.66
+      "rate": 4.64
     },
     {
       "tenor": "1 Yr",
       "years": 1,
-      "rate": 4.77
+      "rate": 4.75
     },
     {
       "tenor": "2 Yr",
@@ -50,12 +50,12 @@
     {
       "tenor": "5 Yr",
       "years": 5,
-      "rate": 4.86
+      "rate": 4.87
     },
     {
       "tenor": "7 Yr",
       "years": 7,
-      "rate": 4.93
+      "rate": 4.94
     },
     {
       "tenor": "10 Yr",
@@ -65,12 +65,12 @@
     {
       "tenor": "20 Yr",
       "years": 20,
-      "rate": 5.46
+      "rate": 5.47
     },
     {
       "tenor": "30 Yr",
       "years": 30,
-      "rate": 5.43
+      "rate": 5.44
     }
   ],
   "spreads": {
@@ -2058,12 +2058,16 @@
         {
           "date": "2026-12-24",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.19
         }
       ]
     },
     "3mo10yr": {
       "label": "3M-10Y",
-      "current": 0.58,
+      "current": 0.54,
       "inverted": false,
       "history": [
         {
@@ -4045,6 +4049,10 @@
         {
           "date": "2026-12-24",
           "value": 0.58
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.54
         }
       ]
     }
